@@ -1,0 +1,12 @@
+{
+  "name": "foni-voices",
+  "version": "1.1.8",
+  "description": "Browse Foní Voices languages and accents, play public demos, see published prices, and request free 2-minute samples or a custom voice.",
+  "mcpServers": {
+    "foni-voices": {
+      "type": "http",
+      "url": "https://mcp.fonivoices.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
