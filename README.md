@@ -25,9 +25,9 @@ Then run `/mcp` inside Gemini CLI to confirm the server and its tools loaded.
 
 | Tool | Purpose |
 | --- | --- |
-| `list_languages` | The catalog of 25 languages, plus languages with a public demo only. |
-| `list_accents` | 29 regional accents, filterable by language. |
-| `get_sample` | A playable URL for a public demo recording. |
+| `list_languages` | The catalog of 29 languages, with demo availability and verified voice counts. |
+| `list_accents` | 53 regional accents, filterable by language. |
+| `get_sample` | A playable URL for one of the 125 public demo recordings. |
 | `get_quote` | Published list prices from fonivoices.com. |
 | `request_free_samples` | Request free 2-minute samples. Work email required. |
 | `request_slack_channel` | Request a shared Slack Connect channel. Work email required. |
@@ -46,3 +46,37 @@ Request and checkout tools only run after the assistant shows you the contact de
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
